@@ -1,0 +1,17 @@
+{
+  "year": 2024,
+  "built": "2026-12-07",
+  "laps_raw": 26606,
+  "laps_clean": 21049,
+  "races": 24,
+  "fits": 53,
+  "strategies": 172,
+  "strategy_races": 16,
+  "style_k": 2,
+  "style_silhouette": 0.29923862682258207,
+  "style_stability_median": 0.4873417721518987,
+  "style_stability_p10": 0.347764319895998,
+  "style_stability_p90": 0.6387832699619772,
+  "style_drivers": 21,
+  "style_pc1_share": 0.5058267589290891
+}

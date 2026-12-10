@@ -1,0 +1,8 @@
+streamlit>=1.40
+pandas
+numpy
+scipy
+scikit-learn
+statsmodels
+plotly
+pyarrow
