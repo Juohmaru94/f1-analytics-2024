@@ -2,7 +2,7 @@
 
 An end-to-end data analytics project on the 2024 Formula 1 season: from raw timing and telemetry data to an interactive dashboard.
 
-**[Live dashboard](ADD-YOUR-STREAMLIT-LINK-HERE)** · Python · pandas · statsmodels · scikit-learn · Plotly · Streamlit
+**[Live dashboard](https://f1-analytics-2024.streamlit.app)** · Python · pandas · statsmodels · scikit-learn · Plotly · Streamlit
 
 ![Overview](docs/Screenshots/overview.png)
 ![Tyres](docs/Screenshots/tyres.png)
