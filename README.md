@@ -4,10 +4,10 @@ An end-to-end data analytics project on the 2024 Formula 1 season: from raw timi
 
 **[Live dashboard](ADD-YOUR-STREAMLIT-LINK-HERE)** · Python · pandas · statsmodels · scikit-learn · Plotly · Streamlit
 
-![Overview](docs/screenshots/overview.png)
-![Tyres](docs/screenshots/tyres.png)
-![Strategy](docs/screenshots/strategy.png)
-![Driving style](docs/screenshots/style.png)
+![Overview](docs/Screenshots/overview.png)
+![Tyres](docs/Screenshots/tyres.png)
+![Strategy](docs/Screenshots/strategy.png)
+![Driving style](docs/Screenshots/style.png)
 
 ## The three questions
 
